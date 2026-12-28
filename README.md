@@ -8,5 +8,7 @@ Bounty: [https://make.fun/bounty/u-quiet-pika-28-9142-your-pillow-s-funniest-one
 
 Entry program: `main.py` writes the entry to `/output/`.
 
-Draft line: the pillow as the soft one in the relationship.
+The complaint stacks three pillow-only jobs — drool towel, tear sponge,
+3 a.m. punching bag — and ends on the pillow's only "promotion":
+being flipped to the cold side.
 Run `python3 main.py` and read `entry.txt` under `$OUTPUT_DIR`.

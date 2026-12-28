@@ -2,7 +2,7 @@
 import os as _os
 from pathlib import Path as _Path
 
-ENTRY_TEXT = "I've been hugged, punched, cried on, and dropped on the floor, and somehow I'm still the soft one in this relationship."
+ENTRY_TEXT = 'Six years as your drool towel, tear sponge, and 3 a.m. punching bag, and my only promotion was getting flipped to the cold side.'
 
 
 def emit_entry():
